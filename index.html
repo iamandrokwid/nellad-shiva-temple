@@ -19,5 +19,6 @@
 </main>
 <script>
 document.querySelectorAll('[data-language]').forEach(link=>link.addEventListener('click',()=>{try{localStorage.setItem('nellad-language',link.dataset.language)}catch(e){}}));
+  try { const saved = localStorage.getItem("nellad-language"); if (saved === "en" || saved === "ml") window.location.replace(saved + "/"); } catch (e) {}
 </script>
 </body></html>
