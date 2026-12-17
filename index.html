@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#351416"><meta name="description" content="Nellad Shiva Temple — നല്ലാട് ശിവക്ഷേത്രം">
+<title>Nellad Shiva Temple | നല്ലാട് ശിവക്ഷേത്രം</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+Malayalam:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="welcome-page">
+<main class="welcome-card">
+<div class="om-mark" aria-hidden="true">ॐ</div><p class="eyebrow">A PLACE OF FAITH & DEVOTION</p>
+<h1>Nellad Shiva Temple</h1><p class="malayalam temple-name">നല്ലാട് ശിവക്ഷേത്രം</p>
+<div class="ornament"><span></span>✦<span></span></div>
+<p class="welcome-copy">Choose your preferred language to enter the temple website.</p>
+<div class="language-actions"><a class="button button-gold" href="en/" data-language="en">English <span>→</span></a><a class="button button-outline" href="ml/" data-language="ml">മലയാളം <span>→</span></a></div>
+<p class="welcome-foot">KERALA · INDIA</p>
+</main>
+<script>
+document.querySelectorAll('[data-language]').forEach(link=>link.addEventListener('click',()=>{try{localStorage.setItem('nellad-language',link.dataset.language)}catch(e){}}));
+</script>
+</body></html>
